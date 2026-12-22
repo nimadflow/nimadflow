@@ -1,6 +1,6 @@
 # NimadFlow
 
-NimadFlow builds open-source tools for keeping humans in control of AI agents.
+I build open-source tools that keep a person in control of what an AI agent is allowed to do.
 
 The core idea is **action-bound, one-time human approval**: an agent may carry out a risky action only after a person approves that exact action, and each approval can be used at most once. Anything the agent reads is treated as data, not as an instruction.
 
